@@ -1,0 +1,40 @@
+
+
+.container{
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  padding: 20px;
+  margin: 5%;
+}
+
+.cards{
+  display: flex;
+  flex-direction: row;
+  border: 2px solid aquamarine;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.card{
+  display: flex;
+  flex-direction: column;
+  border: 2px solid palevioletred;
+  border-radius: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin: 5%;
+  
+}
+
+.card-hover{
+  color: aquamarine;
+  border: 5px solid red;
+  border-radius: 10px;
+  transition: 2s;
+  transform: rotate();
+  font-size: xx-large;
+}

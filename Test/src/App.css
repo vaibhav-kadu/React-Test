@@ -1,0 +1,102 @@
+.html{
+  background:white;
+}
+
+.ticks {
+  position: relative;
+  width: 100%;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    top: -4.5px;
+    border: 5px solid transparent;
+  }
+
+  &::before {
+    left: 0;
+    border-left-color: var(--border);
+  }
+  &::after {
+    right: 0;
+    border-right-color: var(--border);
+  }
+}
+
+.container{
+  width: 1000px;
+  height: 1500px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  padding: 20px;
+  margin: 5%;
+}
+
+.cards{
+  display: flex;
+  flex-direction: row;
+  border: 2px solid aquamarine;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.card{
+  display: flex;
+  flex-direction: column;
+  border: 2px solid palevioletred;
+  border-radius: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin: 5%;
+  
+}
+
+.card-hover{
+  color: aquamarine;
+  border: 5px solid red;
+  border-radius: 10px;
+  transition: 2s;
+  transform: rotate();
+  font-size: xx-large;
+}
+
+.Light{
+  background:white;
+  color: black;
+    display: flex;
+  flex-direction: column;
+  border: 2px solid black;
+  border-radius: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin: 5%;
+}
+
+.Light-hover{
+  color: aquamarine;
+  border: 5px solid black;
+  border-radius: 10px;
+  transition: 2s;
+  transform: rotate();
+  font-size: xx-large;
+
+}
+
+.container-Lignt{
+  background-color: aliceblue;
+  background: white;
+  width: 1000px;
+  height: 1500px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  padding: 20px;
+  margin: 5%;
+}
